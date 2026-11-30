@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <rect width="1000" height="560" fill="#171717"/><rect width="1000" height="42" fill="#292929"/>
+  <circle cx="24" cy="21" r="7" fill="#ff5f57"/><circle cx="48" cy="21" r="7" fill="#febc2e"/><circle cx="72" cy="21" r="7" fill="#28c840"/>
+  <text x="96" y="27" fill="#ddd" font-family="Consolas,monospace" font-size="15">Bukti pengujian CRUD - PUT</text>
+  <text x="36" y="90" fill="#8bd5ff" font-family="Consolas,monospace" font-size="16">PUT /api/items/:id</text>
+  <text x="36" y="142" fill="#d4d4d4" font-family="Consolas,monospace" font-size="17">{</text>
+  <text x="62" y="174" fill="#d4d4d4" font-family="Consolas,monospace" font-size="17">"sukses": true,</text>
+  <text x="62" y="206" fill="#d4d4d4" font-family="Consolas,monospace" font-size="17">"data": {</text>
+  <text x="88" y="238" fill="#d4d4d4" font-family="Consolas,monospace" font-size="16">"nama": "Uji CRUD sementara (diubah)",</text>
+  <text x="88" y="268" fill="#d4d4d4" font-family="Consolas,monospace" font-size="16">"harga": 13000,</text>
+  <text x="88" y="298" fill="#d4d4d4" font-family="Consolas,monospace" font-size="16">"kategori": "praktikum"</text>
+  <text x="62" y="330" fill="#d4d4d4" font-family="Consolas,monospace" font-size="17">}</text>
+  <text x="36" y="362" fill="#d4d4d4" font-family="Consolas,monospace" font-size="17">}</text>
+  <text x="36" y="500" fill="#9cdc9c" font-family="Consolas,monospace" font-size="16">Hasil yang tercatat: data item berhasil diperbarui.</text>
+  <text x="36" y="530" fill="#888" font-family="Consolas,monospace" font-size="13">Rekap berdasarkan riwayat pengujian; bukan screenshot mentah terminal.</text>
+</svg>

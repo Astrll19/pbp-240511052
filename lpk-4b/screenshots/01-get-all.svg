@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <rect width="1000" height="560" fill="#171717"/>
+  <rect width="1000" height="42" fill="#292929"/>
+  <circle cx="24" cy="21" r="7" fill="#ff5f57"/><circle cx="48" cy="21" r="7" fill="#febc2e"/><circle cx="72" cy="21" r="7" fill="#28c840"/>
+  <text x="96" y="27" fill="#ddd" font-family="Consolas,monospace" font-size="15">Bukti pengujian CRUD - GET all</text>
+  <text x="36" y="92" fill="#8bd5ff" font-family="Consolas,monospace" font-size="17">PS&gt; Invoke-RestMethod -Uri "http://localhost:3000/api/items" | ConvertTo-Json -Depth 5</text>
+  <text x="36" y="150" fill="#d4d4d4" font-family="Consolas,monospace" font-size="18">{</text>
+  <text x="62" y="182" fill="#d4d4d4" font-family="Consolas,monospace" font-size="18">"sukses": true,</text>
+  <text x="62" y="214" fill="#d4d4d4" font-family="Consolas,monospace" font-size="18">"jumlah": 0,</text>
+  <text x="62" y="246" fill="#d4d4d4" font-family="Consolas,monospace" font-size="18">"data": []</text>
+  <text x="36" y="278" fill="#d4d4d4" font-family="Consolas,monospace" font-size="18">}</text>
+  <text x="36" y="500" fill="#9cdc9c" font-family="Consolas,monospace" font-size="16">Hasil yang tercatat: HTTP 200; setelah DELETE daftar kosong.</text>
+  <text x="36" y="530" fill="#888" font-family="Consolas,monospace" font-size="13">Rekap berdasarkan riwayat pengujian; bukan screenshot mentah terminal.</text>
+</svg>
