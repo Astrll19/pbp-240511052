@@ -1,0 +1,25 @@
+{
+  "name": "lpk-4a",
+  "version": "1.0.0",
+  "description": "RESTful API sederhana dengan Express (CRUD in-memory)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "crud",
+    "pbp"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "type": "commonjs"
+}
