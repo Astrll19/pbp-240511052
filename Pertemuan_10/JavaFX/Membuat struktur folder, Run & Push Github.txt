@@ -1,0 +1,18 @@
+**Membuat struktur folder :
+
+New-Item -ItemType Directory -Force -Path "lpk-5b-kalkulator\src\main\java\com\umc" | Out-Null
+New-Item -ItemType File -Force -Path "lpk-5b-kalkulator\pom.xml", "lpk-5b-kalkulator\src\main\java\com\umc\MainApp.java" | Out-Null
+cd lpk-5b-kalkulator
+
+**Run Program :
+mvn compile javafx:run
+
+** Push GitHub :
+
+Set-Content -Path .gitignore -Value "target/", ".vscode/", "error.txt" -Encoding ascii
+git init
+git add .
+git commit -m "LKP 5B: Aplikasi kalkulator JavaFX"
+git branch -M main
+git remote add origin (link repositories github) hapus tanda kurung
+git push -u origin main

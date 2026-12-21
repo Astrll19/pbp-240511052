@@ -1,0 +1,25 @@
+**Membuat struktur folder :
+
+dotnet --version
+dotnet new wpf -n Lpk5bWpf -f net8.0
+cd Lpk5bWpf
+
+**Run Program :
+dotnet run
+
+** Push GitHub :
+
+Set-Content -Path .gitignore -Value "target/", ".vscode/", "error.txt" -Encoding ascii
+git init
+git add .
+git commit -m "LKP 5B: Aplikasi kalkulator JavaFX"
+git branch -M main
+git remote add origin (link repositories github) hapus tanda kurung
+git push -u origin main
+
+** Tambahan Code Push GitHub :
+Set-Content -Path .gitignore -Value "bin/", "obj/", ".vs/", ".vscode/" -Encoding ascii
+git rm -r --cached bin obj
+git add .gitignore
+git commit --amend -m "LKP 5B: Aplikasi kalkulator C# WPF"
+git push -f origin main
